@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>conv</title>
+                <script>
+                    var synth = window.speechSynthesis;
+
+                    function speak(){
+                        var text = document.getElementById('text').value;
+                        var utterThis = new SpeechSynthesisUtterance(text);
+                        synth.speak(utterThis);
+                    }
+                </script>
+                <style>
+                    textarea{
+                        color: blue;
+                        width: 900px;
+                        height: 200px;
+                        margin: 5%;
+                        box-shadow: 7px 7px 7px rgb(129, 29, 29);
+                    }
+                    h1{
+                        color: red;
+                    }
+                    body{
+                      background-color: whitesmoke;
+                    }
+                    #bt{
+                        width: 80px;
+                        height: 80px;
+                        color: bisque;
+                        background: grey;
+                    }
+                </style>
+    </head>
+    <body>
+       <marquee behavior="" direction=""> <h1>conversation texte en parole</h1></marquee>
+        <form action="">
+            <textarea type="text" id="text" placeholder="soraty eto ny teninao azafady "></textarea><br>
+            <Center><button onclick="speak()" id="bt" >Avadika</button></center>
+        </form>
+    </body>
+</html>
